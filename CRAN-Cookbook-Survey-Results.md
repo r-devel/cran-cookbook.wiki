@@ -35,32 +35,41 @@
 ## What things could be improved?
 
 ### Communication and Transparency
-1. **Clearer Feedback**: Many users feel the feedback from CRAN volunteers is often terse, abrupt, and lacking in actionable detail. More constructive and detailed responses could help developers understand and resolve issues more efficiently.
-1. **Consistency**: Ensuring that the communication, especially regarding package rejection or removal, is consistent and provides clear reasons and guidelines for fixes.
+- **Clearer Feedback**: Many users feel the feedback from CRAN volunteers is often terse, abrupt, and lacking in actionable detail. More constructive and detailed responses could help developers understand and resolve issues more efficiently.
+- **Consistency**: Ensuring that the communication, especially regarding package rejection or removal, is consistent and provides clear reasons and guidelines for fixes.
 
 ### Reproducibility and Testing Environment
-1. **Aligned Testing Platforms**: Users face issues when packages pass tests on platforms like winbuilder but fail on CRAN due to differences in configuration or versions. Synchronizing these environments would reduce frustrations and streamline the submission process.
-1. **Pre-submission Testing**: Providing tools or services that mimic the exact CRAN testing environments would help developers identify and fix issues before submission. This could include detailed instructions for setting up local environments that match CRAN’s configurations.
+- **Aligned Testing Platforms**: Users face issues when packages pass tests on platforms like winbuilder but fail on CRAN due to differences in configuration or versions. Synchronizing these environments would reduce frustrations and streamline the submission process.
+- **Pre-submission Testing**: Providing tools or services that mimic the exact CRAN testing environments would help developers identify and fix issues before submission. This could include detailed instructions for setting up local environments that match CRAN’s configurations.
 
 ### Flexibility and Policies 
-1. **Grace Periods**: Extending the grace periods for fixing errors, especially for issues arising from changes in R-devel or other dependencies, would be beneficial. The current 14-day notice period can be too short, particularly for complex or unexpected problems.
-1. **Package Size and Example Limits**: Offering more flexibility in package size and example time limits could alleviate the need to split packages unnecessarily or remove valuable examples.
+- **Grace Periods**: Extending the grace periods for fixing errors, especially for issues arising from changes in R-devel or other dependencies, would be beneficial. The current 14-day notice period can be too short, particularly for complex or unexpected problems.
+- **Package Size and Example Limits**: Offering more flexibility in package size and example time limits could alleviate the need to split packages unnecessarily or remove valuable examples.
 
 ### Automation and Tooling 
-1. **Automated Handling of Exceptional Cases**: Developing automated tools to manage exceptional cases, such as archived packages, and providing clear protocols for handling these scenarios would improve the process.
-1. **Soft-Dependency Policies**: Making policies around soft dependencies (Suggests) more open and transparent would help maintainers manage their packages more effectively.
+- **Automated Handling of Exceptional Cases**: Developing automated tools to manage exceptional cases, such as archived packages, and providing clear protocols for handling these scenarios would improve the process.
+- **Soft-Dependency Policies**: Making policies around soft dependencies (Suggests) more open and transparent would help maintainers manage their packages more effectively.
 
 ### Volunteer and Support Model
-1. **Volunteer Workload and Attitude**: Addressing the overwork and varying attitudes of volunteers is crucial. Some volunteers are seen as kind and helpful, while others are perceived as rude and abrasive. Streamlining the workload and possibly increasing the number of volunteers could help improve interactions.
-1. **Support and Documentation**: Enhancing online support and making documentation more navigable and tutorial-style rather than reference-style would aid developers, especially those less familiar with R or CRAN policies.
+- **Volunteer Workload and Attitude**: Addressing the overwork and varying attitudes of volunteers is crucial. Some volunteers are seen as kind and helpful, while others are perceived as rude and abrasive. Streamlining the workload and possibly increasing the number of volunteers could help improve interactions.
+- **Support and Documentation**: Enhancing online support and making documentation more navigable and tutorial-style rather than reference-style would aid developers, especially those less familiar with R or CRAN policies.
 
 ## Which parts of the CRAN processes need better documentation?
 
-1. **Reproducible Testing Environments**: Detailed instructions on how to set up precise, reproducible environments for testing packages are needed. This includes both containerized solutions and step-by-step guides for setting up these environments manually on different operating systems.
-1. **Handling Notices and Responses**: Clear guidelines on how to respond to CRAN maintainers' notices and how to seek clarification on notice emails are required. This includes examples of common issues and appropriate responses to avoid misunderstandings and expedite the submission process.
-1. **Comprehensive Coverage of CRAN Checks**: Documentation should fully explain all CRAN incoming checks, including those not covered by standard `R CMD check` (e.g., URL resolution checks, specific malformed DESCRIPTION checks). It should also detail the configuration of the check machines, environmental variables at each step, and provide insights into the manual checks performed by volunteers.
-1. **Template for Package Setup**: A template or a more detailed guide for setting up packages would be beneficial. This includes best practices for structuring the package, writing documentation, and including necessary files (e.g., tests, examples, README).
-1. **Handling Packages with Online Resources**: Specific guidance on how to manage packages that interface with online resources (e.g., APIs) is essential. This includes best practices for writing tests and examples that rely on these resources, handling authentication securely, and managing dependencies on external services.
+### Reproducible Testing Environments
+- Detailed instructions on how to set up precise, reproducible environments for testing packages are needed. This includes both containerized solutions and step-by-step guides for setting up these environments manually on different operating systems.
+
+### Handling Notices and Responses
+- Clear guidelines on how to respond to CRAN maintainers' notices and how to seek clarification on notice emails are required. This includes examples of common issues and appropriate responses to avoid misunderstandings and expedite the submission process.
+
+### Comprehensive Coverage of CRAN Checks
+- Documentation should fully explain all CRAN incoming checks, including those not covered by standard `R CMD check` (e.g., URL resolution checks, specific malformed DESCRIPTION checks). It should also detail the configuration of the check machines, environmental variables at each step, and provide insights into the manual checks performed by volunteers.
+
+### Template for Package Setup
+- A template or a more detailed guide for setting up packages would be beneficial. This includes best practices for structuring the package, writing documentation, and including necessary files (e.g., tests, examples, README).
+
+### Handling Packages with Online Resources
+- Specific guidance on how to manage packages that interface with online resources (e.g., APIs) is essential. This includes best practices for writing tests and examples that rely on these resources, handling authentication securely, and managing dependencies on external services.
 
 
 
