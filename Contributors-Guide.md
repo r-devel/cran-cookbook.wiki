@@ -26,8 +26,8 @@ To contribute a new recipe, please follow each step in this guide to increase th
 4. **Merge and Clean Up**  
    After your PR is approved by a reviewer, merge it and delete your development branch.
 
-5. **Cookbook Rendering** *(TBD)*  
-   Once merged, a GitHub Action will automatically trigger to render the updated Cookbook.
+5. **Cookbook Rendering**  
+   Once merged, a [GitHub Action](https://github.com/r-devel/cran-cookbook/actions/workflows/publish2.yml) will automatically trigger to render the updated Cookbook.
 
 Thank you for sharing your expertise to help us create a resource that benefits the entire R community!  
 
