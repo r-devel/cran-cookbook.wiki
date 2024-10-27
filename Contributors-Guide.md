@@ -52,7 +52,14 @@ Thank you for sharing your expertise to help us create a resource that benefits 
 [It may also be enriching to include a [callout block](https://quarto.org/docs/authoring/callouts.html) in this section too]
 
 
-
 ------------------------------------------------------------------------
 
 ```
+
+## Style Guide (In-progress)
+
+1. **Tone** 
+1. **Tense** 
+1. **Title Case**
+1. **Selecting Ideal Code or Text Examples**
+1. **Creative Inspiration Tips**
