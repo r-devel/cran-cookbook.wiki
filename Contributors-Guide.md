@@ -60,6 +60,7 @@ Thank you for sharing your expertise to help us create a resource that benefits 
 
 1. **Tone** 
 1. **Tense** 
+   1. [Past vs Present](https://www.google.com/search?q=past+or+present+tense&sca_esv=edbb35aa7c229dd2&ei=-KkeZ6S8Lvai5NoP3--3-A8&ved=0ahUKEwikmMCouq-JAxV2EVkFHd_3Df8Q4dUDCA8&uact=5&oq=past+or+present+tense&gs_lp=Egxnd3Mtd2l6LXNlcnAiFXBhc3Qgb3IgcHJlc2VudCB0ZW5zZTILEAAYgAQYkQIYigUyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARI_hZQAFjYFXAAeAGQAQCYAaMBoAHYEqoBBDcuMTS4AQPIAQD4AQGYAhWgAqETwgIKEAAYgAQYQxiKBcICDhAAGIAEGJECGLEDGIoFwgILEAAYgAQYsQMYigXCAgUQLhiABMICCxAAGIAEGLEDGIMBwgIIEAAYgAQYsQOYAwCSBwQ3LjE0oAeofQ&sclient=gws-wiz-serp)
 1. **Title Case**
 1. **Selecting Ideal Code or Text Examples**
 1. **Creative Inspiration Tips**
