@@ -18,6 +18,7 @@ To contribute a new recipe, please follow each step in this guide to increase th
    After discussing and/or receiving upvotes on your topic, fork the repo and create a new branch for your contribution.  
    - Carefully select the appropriate [**Cookbook chapter**](https://github.com/r-devel/cran-cookbook/blob/main/website/_quarto.yml#L15-L22) that aligns with your recipe, whether it’s related to specific components of an R package or general issues/best practices.  
    - Follow the **recipe template** outlined below ⬇️ to structure your content consistently.
+   - Don't forget to add your name as a bullet point (if you desire) to the Contributors section in the [preface.qmd chapter](https://github.com/r-devel/cran-cookbook/blob/main/website/preface.qmd#L37)
 
 3. **Submit a Pull Request (PR)**  
    Once your recipe is prepared, submit a PR for review.
