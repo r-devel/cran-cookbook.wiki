@@ -24,7 +24,7 @@ To contribute a new recipe, please follow each step in this guide to increase th
    Once your recipe is prepared, submit a PR for review.
 
 4. **Merge and Clean Up**  
-   After your PR is approved by a reviewer, merge it and delete your development branch.
+   After your PR is approved by a reviewer, please merge it **yourself** and delete your development branch.
 
 5. **Cookbook Rendering**  
    Once merged, a [GitHub Action](https://github.com/r-devel/cran-cookbook/actions/workflows/publish2.yml) will automatically trigger to render the updated Cookbook.
